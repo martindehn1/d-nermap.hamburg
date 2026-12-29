@@ -342,7 +342,7 @@ ${JSON.stringify({ "@context": "https://schema.org", "@graph": ld }, null, 2)}
 
 <footer class="dm-footer">
   <p>${SITE_NAME} — ein Projekt von <a href="https://socialfokus.de/" target="_blank" rel="noopener" style="color: var(--accent-2);">${AUTHOR} / Social Fokus</a></p>
-  <p><a href="/datenschutz/" style="color: var(--text-faint);">Datenschutz &amp; Impressum</a></p>
+  <p><a href="/impressum/" style="color: var(--text-dim);">Website-Impressum</a> · <a href="/datenschutz/" style="color: var(--text-dim);">Datenschutz &amp; App-Impressum</a></p>
 </footer>
 
 <script defer src="/assets/js/click-tracking.js?v=pageviews-20260915"></script>
